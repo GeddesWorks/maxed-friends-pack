@@ -5,7 +5,6 @@
 param([switch]$NoPlay, [string]$PackUrl)
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
-[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 $repo = 'https://raw.githubusercontent.com/GeddesWorks/maxed-friends-pack/main'
 $allowed = @("$repo/files/", 'https://github.com/horizon-rust/horizon-mods/releases/download/', 'https://cdn.modrinth.com/data/')
 if ($PackUrl) { $repo = $PackUrl.TrimEnd('/'); $allowed += "$repo/files/" }   # only for testing the pack before it is published
@@ -29,6 +28,18 @@ function Set-Keys($path, $values) {
 function Get-Key($path, $key) { Read-Lines $path | Where-Object { $_.StartsWith("${key}:") } | Select-Object -First 1 | ForEach-Object { $_.Substring($key.Length + 1) } }
 function Hash($path) { (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() }
 
+function Download($url, $to) {
+    # Some connections to GitHub crawl. Drop a slow one and carry on with a new one from where it stopped.
+    # The last try is patient, for a slow internet connection.
+    Remove-Item -LiteralPath $to -Force -ErrorAction SilentlyContinue
+    $ErrorActionPreference = 'Continue'
+    foreach ($try in 1..5) {
+        $slow = if ($try -lt 5) { '100000', '4' } else { '1000', '30' }
+        $why = & "$env:SystemRoot\System32\curl.exe" -fsSL --proto-redir '=https' --connect-timeout 10 --speed-limit $slow[0] --speed-time $slow[1] -C - -o $to $url 2>&1 | ForEach-Object { "$_" }
+        if ($LASTEXITCODE -eq 0) { return }
+    }
+    throw "Download failed ($($why | Select-Object -Last 1))"
+}
 function Find-Launcher {
     $script:exe = Join-Path $env:LOCALAPPDATA 'Programs\Horizon Launcher\horizon-launcher.exe'
     if (-not (Test-Path $exe)) {
@@ -40,8 +51,8 @@ function Find-Launcher {
 }
 
 function Get-Pack {
-    $client = New-Object Net.WebClient
-    try { $pack = $utf8.GetString($client.DownloadData("$repo/pack.json")) | ConvertFrom-Json } finally { $client.Dispose() }
+    $tmp = [IO.Path]::GetTempFileName()
+    try { Download "$repo/pack.json" $tmp; $pack = [IO.File]::ReadAllText($tmp, $utf8) | ConvertFrom-Json } finally { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
     if ($pack.format -ne 1) { throw 'This pack needs a newer setup file. Ask Collin for it.' }
     if ($pack.horizon -notmatch '^nightly-\d{4}-\d\d-\d\d-[0-9a-f]{7}$') { throw 'pack.json names a Horizon version this script does not accept.' }
     foreach ($f in $pack.files) {
@@ -89,14 +100,13 @@ function Update-Files($gameDir, $pack) {
         foreach ($f in $todo) {
             $n++; Say "  $n of $($todo.Count): $((Split-Path $f.path -Leaf) -replace "$section.", '')"
             $tmp = Join-Path $stage $f.sha256
-            $client = New-Object Net.WebClient
-            try { $client.DownloadFile($f.url, $tmp) } finally { $client.Dispose() }
+            Download $f.url $tmp
             if ((Hash $tmp) -ne $f.sha256) { throw "$($f.path) did not match its checksum, so nothing was changed." }
         }
         foreach ($f in $todo) {
             $to = Join-Path $gameDir $f.path
             New-Item -ItemType Directory -Force (Split-Path $to) | Out-Null
-            Move-Item -LiteralPath (Join-Path $stage $f.sha256) -Destination $to -Force
+            Copy-Item -LiteralPath (Join-Path $stage $f.sha256) -Destination $to -Force
         }
     } finally { Remove-Item -LiteralPath $stage -Recurse -Force -ErrorAction SilentlyContinue }
 
