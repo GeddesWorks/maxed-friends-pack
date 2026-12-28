@@ -1,0 +1,10 @@
+[package]
+name = "mod-rain_on_blocks"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[package.metadata.horizon]
+sdk = "050b30414bdb49c022cc73e0bcdee6af25f6ea6a"

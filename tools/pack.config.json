@@ -1,0 +1,19 @@
+{
+  "profile": "maxed",
+  "repo": "GeddesWorks/maxed-friends-pack",
+  "serverName": "GeddesWorks",
+  "serverAddress": "mcsurvival.geddesworks.com",
+  "ownMods": {
+    "elytra_banking": "GPL-3.0-only, source in source/elytra_banking",
+    "rain_on_blocks": "MIT, source in source/rain_on_blocks",
+    "jei_horizon": "MIT, https://github.com/redere1234/jei-horizon plus source/jei_horizon/local-fix.patch"
+  },
+  "modSettings": {
+    "inventory_hud_next/inv_enabled": "false",
+    "horizon_inventory/sort": "true"
+  },
+  "optionKeys": ["ao", "biomeBlendRadius", "cutoutLeaves", "entityDistanceScaling", "entityShadows", "graphicsPreset", "improvedFog", "improvedTransparency", "maxAnisotropyBit", "mipmapLevels", "renderClouds", "cloudRange", "textureFiltering", "weatherRadius"],
+  "optionValues": { "renderDistance": "24", "simulationDistance": "12" },
+  "graphicsKeys": ["preset", "farDetail", "opaqueIce", "greedyMeshing", "fxaa", "taa", "pickedShaderPack", "betterGrass"],
+  "graphicsValues": { "lodDistance": "2048" }
+}

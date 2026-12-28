@@ -1,0 +1,169 @@
+{
+    "format":  1,
+    "version":  "2026.12.28.1",
+    "notes":  "",
+    "horizon":  "nightly-2026-12-28-a397cae",
+    "server":  {
+                   "name":  "GeddesWorks",
+                   "address":  "mcsurvival.geddesworks.com"
+               },
+    "files":  [
+                  {
+                      "path":  "horizon-mods/appleskin_plus.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/appleskin_plus-2.0.1/appleskin_plus.hmod",
+                      "sha256":  "cd1d5bc41d320e9494b0274a0fdfdf5e24d76985eafa7d42527ebabc08d1ba67"
+                  },
+                  {
+                      "path":  "horizon-mods/armored_elytra.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/armored_elytra-0.3.1/armored_elytra-0.3.1.hmod",
+                      "sha256":  "b9408a8015d032773713231bdf1b3f3a8ea5129f75e965193865b96d00fcedef"
+                  },
+                  {
+                      "path":  "horizon-mods/elytra_banking.hmod",
+                      "url":  "https://raw.githubusercontent.com/GeddesWorks/maxed-friends-pack/main/files/0ac0662b4f711a59-elytra_banking.hmod",
+                      "sha256":  "0ac0662b4f711a59bc123b66b0a17e9128d66e0322f1538e06973a392d7438c7"
+                  },
+                  {
+                      "path":  "horizon-mods/ench_desc.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/ench_desc-1.0.5/enchantment_descriptions.hmod",
+                      "sha256":  "8d294d8e1c406b671f70a00ca69f44357fa4b93eb1a95180e3befc077f08dc05"
+                  },
+                  {
+                      "path":  "horizon-mods/fps_overlay.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/fps_overlay-3.0.4/fps_overlay-3.0.4.hmod",
+                      "sha256":  "bfce69c2df68d8db6f650169a9e3ccddd3750f53da4665be37ba7dc1461548da"
+                  },
+                  {
+                      "path":  "horizon-mods/inventory_hud_next.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/inventory_hud_next-1.0.0/inventory_hud_next-1.0.0.hmod",
+                      "sha256":  "95298252aa63fb76dbae4b7b31e692d2bb1533125756651eaab399468d5a52a2"
+                  },
+                  {
+                      "path":  "horizon-mods/jade_horizon.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/jade_horizon-0.1.4/jade_horizon-0.1.4.hmod",
+                      "sha256":  "d6b2738f4410564941aff263f8f552b2fa22805f3bb45051a0bb5a5da84520ad"
+                  },
+                  {
+                      "path":  "horizon-mods/jei_horizon.hmod",
+                      "url":  "https://raw.githubusercontent.com/GeddesWorks/maxed-friends-pack/main/files/acb85e82d4e2be32-jei_horizon.hmod",
+                      "sha256":  "acb85e82d4e2be324007f6331eb5d0bbaf1e38080a2098a2e12a593674a6e624"
+                  },
+                  {
+                      "path":  "horizon-mods/rain_on_blocks.hmod",
+                      "url":  "https://raw.githubusercontent.com/GeddesWorks/maxed-friends-pack/main/files/ae6b65e12647e334-rain_on_blocks.hmod",
+                      "sha256":  "ae6b65e12647e33460d8687dca799d85e09ed1020841132a8f5ddb846dae186e"
+                  },
+                  {
+                      "path":  "horizon-mods/shulkerboxtooltip_hzn.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/shulkerboxtooltip_hzn-1.0.3/shulkerboxtooltip_hzn.hmod",
+                      "sha256":  "380bf7ebcfbc21f890716529484c20a47a0717d640927d888dfe8a592a04a9dc"
+                  },
+                  {
+                      "path":  "horizon-mods/zoom.hmod",
+                      "url":  "https://github.com/horizon-rust/horizon-mods/releases/download/zoom-3.0.5/zoom-3.0.5.hmod",
+                      "sha256":  "f56b90e6af96e0b79fda53ffe61d7b3da4b2ff702120abd45162c70184eb452e"
+                  },
+                  {
+                      "path":  "resourcepacks/Beautiful Enchanted Books - MC 26.1.2 - 9.0.0.zip",
+                      "url":  "https://cdn.modrinth.com/data/VDTtLGSV/versions/qkLHHRk7/Beautiful%20Enchanted%20Books%20-%20MC%2026.1.2%20-%209.0.0.zip",
+                      "sha256":  "1e42690366ae78816aebd3da955613e73866b2908ebeda22b5487c64d7cce0c6"
+                  },
+                  {
+                      "path":  "resourcepacks/Fancy Crops v1.4.zip",
+                      "url":  "https://cdn.modrinth.com/data/UGEVQ6t9/versions/I3d6FlUX/Fancy%20Crops%20v1.4.zip",
+                      "sha256":  "ea303281317c7925fcd25b4ef4f4d2d0feda93f6671cb2ee5ad468af17e0ee65"
+                  },
+                  {
+                      "path":  "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+                      "url":  "https://cdn.modrinth.com/data/50dA9Sha/versions/xfE3qfr5/FreshAnimations_v1.11.2_26.1%2B.zip",
+                      "sha256":  "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05"
+                  },
+                  {
+                      "path":  "resourcepacks/§8§lDarkmode §f§lColourful Containers§8.zip",
+                      "url":  "https://cdn.modrinth.com/data/PCGR5Y1W/versions/7grstCHa/%C2%A78%C2%A7lDarkmode%20%C2%A7f%C2%A7lColourful%20Containers%C2%A78.zip",
+                      "sha256":  "c828063ee8261503914cad4d135f9a124192614e71e06e5876d6329fce7543f1"
+                  },
+                  {
+                      "path":  "resourcepacks/§6§lVanilla Experience+§0.zip",
+                      "url":  "https://cdn.modrinth.com/data/8bf2GogI/versions/mkAZb0Yd/%C2%A76%C2%A7lVanilla%20Experience%2B%C2%A70.zip",
+                      "sha256":  "61e094cdd38bf29414dd9441e6c7e7a7ec2971c0ca74d03e1e7a11031e6b3e35"
+                  },
+                  {
+                      "path":  "resourcepacks/Redstone Tweaks 2.5.6.zip",
+                      "url":  "https://cdn.modrinth.com/data/RvfAlf4Z/versions/A19pA3wb/Redstone%20Tweaks%202.5.6.zip",
+                      "sha256":  "2a9d24485e702b13a16a8b56a6656c6c8c93369beb949f95895f21703e803f5e"
+                  },
+                  {
+                      "path":  "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+                      "url":  "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+                      "sha256":  "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4"
+                  }
+              ],
+    "modLines":  [
+                     "mod.appleskin_plus:true",
+                     "mod.armored_elytra:true",
+                     "mod.elytra_banking:true",
+                     "mod.ench_desc:true",
+                     "mod.fps_overlay:true",
+                     "mod.horizon_inventory:true",
+                     "mod.inventory_hud_next:true",
+                     "mod.jade_horizon:true",
+                     "mod.jei_horizon:true",
+                     "mod.rain_on_blocks:true",
+                     "mod.shulkerboxtooltip_hzn:true",
+                     "mod.zoom:true",
+                     "key.horizon_inventory.sort:key.mouse.middle"
+                 ],
+    "modSettings":  {
+                        "inventory_hud_next/inv_enabled":  "false",
+                        "horizon_inventory/sort":  "true"
+                    },
+    "options":  {
+                    "ao":  "true",
+                    "biomeBlendRadius":  "3",
+                    "cutoutLeaves":  "true",
+                    "entityDistanceScaling":  "1.5",
+                    "entityShadows":  "true",
+                    "graphicsPreset":  "\"custom\"",
+                    "maxAnisotropyBit":  "2",
+                    "textureFiltering":  "0",
+                    "improvedFog":  "true",
+                    "improvedTransparency":  "false",
+                    "mipmapLevels":  "4",
+                    "renderClouds":  "\"true\"",
+                    "cloudRange":  "128",
+                    "weatherRadius":  "10",
+                    "renderDistance":  "24",
+                    "simulationDistance":  "12"
+                },
+    "graphics":  {
+                     "preset":  "custom",
+                     "farDetail":  "full",
+                     "opaqueIce":  "false",
+                     "greedyMeshing":  "false",
+                     "fxaa":  "true",
+                     "taa":  "false",
+                     "pickedShaderPack":  "ComplementaryUnbound_r5.10.1.zip",
+                     "lodDistance":  "2048"
+                 },
+    "resourcePacks":  [
+                          "file/Beautiful Enchanted Books - MC 26.1.2 - 9.0.0.zip",
+                          "file/Fancy Crops v1.4.zip",
+                          "file/FreshAnimations_v1.11.2_26.1+.zip",
+                          "file/§8§lDarkmode §f§lColourful Containers§8.zip",
+                          "file/§6§lVanilla Experience+§0.zip",
+                          "file/Redstone Tweaks 2.5.6.zip"
+                      ],
+    "shader":  "ComplementaryUnbound_r5.10.1.zip",
+    "shaderSettings":  [
+                           "ANISOTROPIC_FILTER=8",
+                           "CLOUD_QUALITY=3",
+                           "DETAIL_QUALITY=3",
+                           "LIGHTSHAFT_QUALI_DEFINE=3",
+                           "SHADOW_QUALITY=4",
+                           "shadowDistance=256.0",
+                           "ATM_FOG_DISTANCE=300",
+                           "ATM_FOG_MULT=0.50",
+                           "BORDER_FOG=false"
+                       ]
+}

@@ -1,0 +1,12 @@
+{"rain_on_blocks.setting.enabled":"Rain sounds on blocks",
+"rain_on_blocks.setting.volume":"Volume",
+"rain_on_blocks.setting.density":"How often drops are heard",
+"rain_on_blocks.setting.metal":"Metal",
+"rain_on_blocks.setting.glass":"Glass and ice",
+"rain_on_blocks.setting.fabric":"Wool, carpet and beds",
+"rain_on_blocks.setting.foliage":"Leaves and plants",
+"rain_on_blocks.setting.water":"Water",
+"rain_on_blocks.setting.hot":"Lava, magma and fire (hiss)",
+"rain_on_blocks.setting.crystal":"Amethyst (chimes)",
+"rain_on_blocks.setting.music":"Note blocks",
+"rain_on_blocks.setting.bell":"Bells"}

@@ -1,0 +1,13 @@
+id = "rain_on_blocks"
+name = "Rain on Blocks"
+version = "0.1.0"
+description = "Rain sounds different on metal, glass, wool, leaves, water, lava, amethyst, note blocks and bells. Own code, vanilla sounds only."
+authors = ["Collin"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "9cf31ea65943a2a8674458872c58b3dd8e6d1f48681b81c650501ac598aaa25d4d1242f0824c7f799de4cc93856c7cf2fea1c2c391ec028917efeb4a15227538"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

@@ -1,0 +1,13 @@
+id = "elytra_banking"
+name = "Elytra Banking"
+version = "0.1.0"
+description = "Elytra flight that banks: roll with the mouse, turn with the bank, loop and barrel roll."
+authors = []
+license = "GPL-3.0-only"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "6f8ea21b71a9fd40cb5d17d2eac7321387692e07c056c0cc88933bdb9fb731e51405e6ac6e737804b7411752e16d4d643563d7d807b6970d05776ef3cdfeb030"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

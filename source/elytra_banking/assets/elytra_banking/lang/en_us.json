@@ -1,0 +1,9 @@
+{"elytra_banking.setting.enabled": "Banked elytra flight",
+"elytra_banking.setting.roll_sensitivity": "Roll sensitivity",
+"elytra_banking.setting.pitch_sensitivity": "Pitch sensitivity",
+"elytra_banking.setting.yaw_key_speed": "A/D turn speed",
+"elytra_banking.setting.bank_turn_speed": "Turn speed at a full bank",
+"elytra_banking.setting.smooth": "Smooth the mouse",
+"elytra_banking.setting.invert_pitch": "Invert up and down",
+"elytra_banking.setting.auto_level": "Level out by itself",
+"elytra_banking.key.toggle": "Turn banked flight on or off"}
